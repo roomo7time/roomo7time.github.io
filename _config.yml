@@ -8,9 +8,9 @@ middle_name:
 last_name: Park
 contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Jaewoo Park — Lead Research Scientist at AIVEX Inc., developing deep learning-based machine vision inspection algorithms.
+  Jaewoo Park — Senior Applied Research Scientist at Lunit, working on long-tailed learning with noisy labels in computational pathology and automated algorithm discovery with LLM agents.
 footer_text:
-keywords: Jaewoo Park, AIVEX, deep learning, computer vision, machine vision inspection, defect detection, research scientist # add your own keywords or leave empty
+keywords: Jaewoo Park, Lunit, computational pathology, long-tailed learning, noisy labels, algorithm discovery, LLM agents, anomaly detection, defect detection, deep learning, computer vision, research scientist # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
