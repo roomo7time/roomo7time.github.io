@@ -24,6 +24,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Senior Applied Research Scientist at Lunit. My current research focuses on long-tailed learning with noisy labels in computational pathology, and on automated algorithm discovery with LLM agents. I received my Ph.D. in Electrical and Electronic Engineering from Yonsei University.
+I am a Senior Applied Research Scientist at Lunit. My current research focuses on long-tailed learning with noisy labels in computational pathology, and on automated algorithm discovery with LLM agents. I received my Ph.D. in Electrical and Electronic Engineering from Yonsei University under Prof. Andrew Beng Jin Teoh, my M.S. in Mathematics from Yonsei University under Prof. Hi Jun Choe, and my B.Sc. in Mathematics from the University of Sydney.
 
 Before joining Lunit, my research centered on anomaly detection, where I took a theoretically principled approach. I also explored how the priors of modern generative models and LLMs can extend anomaly detection to diverse application domains. The methods I developed are deployed on production lines across multiple industries.
